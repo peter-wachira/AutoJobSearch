@@ -1,0 +1,40 @@
+# ------------------------
+# Python
+# ------------------------
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Bytecode & caches
+*.egg-info/
+.eggs/
+*.egg
+*.manifest
+*.spec
+
+# Distribution / packaging
+build/
+dist/
+*.wheel
+*.tar.gz
+
+# Logs
+*.log
+
+# Environment variables
+.env
+*.env
+
+# ------------------------
+# Playwright
+# ------------------------
+# Test results & reports
+test-results/
+playwright-report/
+blob-report/
+
+# Browsers (Playwright can re-install thes
